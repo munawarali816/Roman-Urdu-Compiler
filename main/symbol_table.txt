@@ -1,0 +1,9 @@
+ID  TYPE Datatype   address  initVal 
+Markazi func void 1 0
+t1 var INT 0 1
+i var INT 4 0
+t2 var INT 8 10
+n var INT 12 0
+t3 var INT 16 4
+t4 var INT 20 0
+y var INT 24 0

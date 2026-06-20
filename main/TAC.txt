@@ -1,0 +1,8 @@
+outS How to boost your mental health 
+Assign 0 4
+Assign 8 12
+outV 12
+* 12 16 20
+Assign 20 24
+outV 24
+end
